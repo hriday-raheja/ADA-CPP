@@ -1,0 +1,49 @@
+# Analysis and Design of Algorithms in C++
+
+A structured collection of **Algorithm Design & Analysis** programs and theoretical complexity notes written in C++.
+
+## Purpose
+
+This repository is designed to master asymptotic analysis, Divide & Conquer, Greedy, Dynamic Programming, Backtracking, Branch & Bound, and NP-Completeness.
+
+## Repository Structure
+
+| Folder | Topic | Status |
+|--------|-------|--------|
+| `01_Algorithm-Fundamentals/` | Algorithm Fundamentals | Planned |
+| `02_Heap-and-Heap-Sort/` | Heap and Heap Sort | Planned |
+| `03_Divide-and-Conquer/` | Divide and Conquer | Planned |
+| `04_Binary-Search/` | Binary Search | Planned |
+| `05_Merge-Sort/` | Merge Sort | Planned |
+| `06_Quick-Sort/` | Quick Sort | Planned |
+| `07_Strassens-Matrix-Multiplication/` | Strassens Matrix Multiplication | Planned |
+| `08_Greedy-Strategy/` | Greedy Strategy | Planned |
+| `09_Optimal-Merge-Patterns/` | Optimal Merge Patterns | Planned |
+| `10_Huffman-Coding/` | Huffman Coding | Planned |
+| `11_Minimum-Spanning-Tree/` | Minimum Spanning Tree | Planned |
+| `12_Fractional-Knapsack/` | Fractional Knapsack | Planned |
+| `13_Job-Sequencing/` | Job Sequencing | Planned |
+| `14_Single-Source-Shortest-Path/` | Single Source Shortest Path | Planned |
+| `15_Dynamic-Programming/` | Dynamic Programming | Planned |
+| `16_0-1-Knapsack/` | 0 1 Knapsack | Planned |
+| `17_Multistage-Graph/` | Multistage Graph | Planned |
+| `18_Reliability-Design/` | Reliability Design | Planned |
+| `19_Floyd-Warshall/` | Floyd Warshall | Planned |
+| `20_Backtracking/` | Backtracking | Planned |
+| `21_8-Queens/` | 8 Queens | Planned |
+| `22_Hamiltonian-Cycle/` | Hamiltonian Cycle | Planned |
+| `23_Graph-Colouring/` | Graph Colouring | Planned |
+| `24_Branch-and-Bound/` | Branch and Bound | Planned |
+| `25_Travelling-Salesman-Problem/` | Travelling Salesman Problem | Planned |
+| `26_Lower-Bound-Theory/` | Lower Bound Theory | Planned |
+| `27_Parallel-Algorithms/` | Parallel Algorithms | Planned |
+| `28_BST-and-Height-Balanced-Trees/` | BST and Height Balanced Trees | Planned |
+| `29_2-3-Trees/` | 2 3 Trees | Planned |
+| `30_B-Trees/` | B Trees | Planned |
+| `31_Tree-and-Graph-Traversals/` | Tree and Graph Traversals | Planned |
+| `32_NP-Completeness/` | NP Completeness | Planned |
+
+## Author
+
+**Hriday Raheja**  
+B.Tech Computer Science
