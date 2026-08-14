@@ -10,10 +10,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 
 | Folder | Topic | Status |
 |--------|-------|--------|
-| `01_Algorithm-Fundamentals/` | Algorithm Fundamentals | Planned |
-| `02_Heap-and-Heap-Sort/` | Heap and Heap Sort | Planned |
-| `03_Divide-and-Conquer/` | Divide and Conquer | Planned |
-| `04_Binary-Search/` | Binary Search | Planned |
+| `01_Algorithm-Fundamentals/` | Algorithm Fundamentals | Completed |
+| `02_Heap-and-Heap-Sort/` | Heap and Heap Sort | Completed |
+| `03_Divide-and-Conquer/` | Divide and Conquer | Completed |
+| `04_Binary-Search/` | Binary Search | Completed |
 | `05_Merge-Sort/` | Merge Sort | Planned |
 | `06_Quick-Sort/` | Quick Sort | Planned |
 | `07_Strassens-Matrix-Multiplication/` | Strassens Matrix Multiplication | Planned |
