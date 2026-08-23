@@ -14,10 +14,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `02_Heap-and-Heap-Sort/` | Heap and Heap Sort | Completed |
 | `03_Divide-and-Conquer/` | Divide and Conquer | Completed |
 | `04_Binary-Search/` | Binary Search | Completed |
-| `05_Merge-Sort/` | Merge Sort | Planned |
-| `06_Quick-Sort/` | Quick Sort | Planned |
-| `07_Strassens-Matrix-Multiplication/` | Strassens Matrix Multiplication | Planned |
-| `08_Greedy-Strategy/` | Greedy Strategy | Planned |
+| `05_Merge-Sort/` | Merge Sort | Completed |
+| `06_Quick-Sort/` | Quick Sort | Completed |
+| `07_Strassens-Matrix-Multiplication/` | Strassens Matrix Multiplication | Completed |
+| `08_Greedy-Strategy/` | Greedy Strategy | Completed |
 | `09_Optimal-Merge-Patterns/` | Optimal Merge Patterns | Planned |
 | `10_Huffman-Coding/` | Huffman Coding | Planned |
 | `11_Minimum-Spanning-Tree/` | Minimum Spanning Tree | Planned |
