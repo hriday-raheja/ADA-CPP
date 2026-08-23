@@ -1,8 +1,6 @@
 # Greedy Choice Property
 
-> Initial study notes outline for **Greedy Choice**.
+A problem exhibits the **Greedy Choice Property** when a globally optimal solution can be arrived at by making a locally optimal (greedy) choice first, without considering results from subproblems beforehand.
 
-## Overview
-
-- Topic: Greedy Choice
-- Status: Initial draft
+- Example where it holds: **Fractional Knapsack** (always pick highest value-to-weight ratio).
+- Example where it fails: **0/1 Knapsack** (picking highest ratio can block higher total value).
