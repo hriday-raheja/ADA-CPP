@@ -1,8 +1,6 @@
 # Fractional Knapsack Analysis
 
-> Initial study notes outline for **Fractional Knapsack Analysis**.
-
-## Overview
-
-- Topic: Fractional Knapsack Analysis
-- Status: Initial draft
+- **Greedy Criterion:** Sort items in descending order of `value / weight` ratio.
+- **Time Complexity:** `O(n log n)` for sorting + `O(n)` linear scan.
+- **Space Complexity:** `O(1)` auxiliary (in-place sort).
+- **Optimality:** Guaranteed optimal because items are infinitely divisible.
