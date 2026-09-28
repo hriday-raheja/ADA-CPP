@@ -18,10 +18,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `06_Quick-Sort/` | Quick Sort | Completed |
 | `07_Strassens-Matrix-Multiplication/` | Strassens Matrix Multiplication | Completed |
 | `08_Greedy-Strategy/` | Greedy Strategy | Completed |
-| `09_Optimal-Merge-Patterns/` | Optimal Merge Patterns | Planned |
-| `10_Huffman-Coding/` | Huffman Coding | Planned |
-| `11_Minimum-Spanning-Tree/` | Minimum Spanning Tree | Planned |
-| `12_Fractional-Knapsack/` | Fractional Knapsack | Planned |
+| `09_Optimal-Merge-Patterns/` | Optimal Merge Patterns | Completed |
+| `10_Huffman-Coding/` | Huffman Coding | Completed |
+| `11_Minimum-Spanning-Tree/` | Minimum Spanning Tree | Completed |
+| `12_Fractional-Knapsack/` | Fractional Knapsack | Completed |
 | `13_Job-Sequencing/` | Job Sequencing | Planned |
 | `14_Single-Source-Shortest-Path/` | Single Source Shortest Path | Planned |
 | `15_Dynamic-Programming/` | Dynamic Programming | Planned |
