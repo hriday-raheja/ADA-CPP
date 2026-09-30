@@ -1,8 +1,5 @@
 # Optimal Substructure in Dynamic Programming
 
-> Initial study notes outline for **Optimal Substructure**.
+A problem satisfies **Optimal Substructure** if an optimal solution to the overall problem can be constructed from optimal solutions to its subproblems.
 
-## Overview
-
-- Topic: Optimal Substructure
-- Status: Initial draft
+- **Example (Shortest Path):** If `u -> ... -> x -> ... -> v` is a shortest path from `u` to `v`, then `u -> ... -> x` is a shortest path from `u` to `x`.
