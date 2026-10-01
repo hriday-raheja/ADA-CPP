@@ -1,8 +1,5 @@
 # 0/1 Knapsack Complexity Analysis
 
-> Initial study notes outline for **Knapsack Analysis**.
-
-## Overview
-
-- Topic: Knapsack Analysis
-- Status: Initial draft
+- **Time Complexity:** `O(n * W)` (pseudo-polynomial in knapsack capacity `W`).
+- **Space Complexity:** `O(n * W)` for full table reconstruction (`O(W)` if only max value is needed).
+- **NP-Completeness:** Decision version is weakly NP-complete.
