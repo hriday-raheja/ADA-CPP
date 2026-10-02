@@ -22,10 +22,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `10_Huffman-Coding/` | Huffman Coding | Completed |
 | `11_Minimum-Spanning-Tree/` | Minimum Spanning Tree | Completed |
 | `12_Fractional-Knapsack/` | Fractional Knapsack | Completed |
-| `13_Job-Sequencing/` | Job Sequencing | Planned |
-| `14_Single-Source-Shortest-Path/` | Single Source Shortest Path | Planned |
-| `15_Dynamic-Programming/` | Dynamic Programming | Planned |
-| `16_0-1-Knapsack/` | 0 1 Knapsack | Planned |
+| `13_Job-Sequencing/` | Job Sequencing | Completed |
+| `14_Single-Source-Shortest-Path/` | Single Source Shortest Path | Completed |
+| `15_Dynamic-Programming/` | Dynamic Programming | Completed |
+| `16_0-1-Knapsack/` | 0 1 Knapsack | Completed |
 | `17_Multistage-Graph/` | Multistage Graph | Planned |
 | `18_Reliability-Design/` | Reliability Design | Planned |
 | `19_Floyd-Warshall/` | Floyd Warshall | Planned |
