@@ -26,10 +26,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `14_Single-Source-Shortest-Path/` | Single Source Shortest Path | Completed |
 | `15_Dynamic-Programming/` | Dynamic Programming | Completed |
 | `16_0-1-Knapsack/` | 0 1 Knapsack | Completed |
-| `17_Multistage-Graph/` | Multistage Graph | Planned |
-| `18_Reliability-Design/` | Reliability Design | Planned |
-| `19_Floyd-Warshall/` | Floyd Warshall | Planned |
-| `20_Backtracking/` | Backtracking | Planned |
+| `17_Multistage-Graph/` | Multistage Graph | Completed |
+| `18_Reliability-Design/` | Reliability Design | Completed |
+| `19_Floyd-Warshall/` | Floyd Warshall | Completed |
+| `20_Backtracking/` | Backtracking | Completed |
 | `21_8-Queens/` | 8 Queens | Planned |
 | `22_Hamiltonian-Cycle/` | Hamiltonian Cycle | Planned |
 | `23_Graph-Colouring/` | Graph Colouring | Planned |
