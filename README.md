@@ -30,10 +30,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `18_Reliability-Design/` | Reliability Design | Completed |
 | `19_Floyd-Warshall/` | Floyd Warshall | Completed |
 | `20_Backtracking/` | Backtracking | Completed |
-| `21_8-Queens/` | 8 Queens | Planned |
-| `22_Hamiltonian-Cycle/` | Hamiltonian Cycle | Planned |
-| `23_Graph-Colouring/` | Graph Colouring | Planned |
-| `24_Branch-and-Bound/` | Branch and Bound | Planned |
+| `21_8-Queens/` | 8 Queens | Completed |
+| `22_Hamiltonian-Cycle/` | Hamiltonian Cycle | Completed |
+| `23_Graph-Colouring/` | Graph Colouring | Completed |
+| `24_Branch-and-Bound/` | Branch and Bound | Completed |
 | `25_Travelling-Salesman-Problem/` | Travelling Salesman Problem | Planned |
 | `26_Lower-Bound-Theory/` | Lower Bound Theory | Planned |
 | `27_Parallel-Algorithms/` | Parallel Algorithms | Planned |
