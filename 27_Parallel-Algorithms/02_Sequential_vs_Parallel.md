@@ -1,8 +1,8 @@
 # Sequential vs Parallel Execution
 
-> Initial study notes outline for **Sequential vs Parallel**.
-
-## Overview
-
-- Topic: Sequential vs Parallel
-- Status: Initial draft
+| Aspect | Sequential Algorithm | Parallel Algorithm |
+|--------|----------------------|--------------------|
+| **Execution** | Single instruction stream | Multiple concurrent streams |
+| **Bottleneck** | Total operations `T(n)` | Critical path span + synchronization overhead |
+| **Memory** | Single shared address space | Shared memory (threads) or message passing |
+| **Determinism** | Always deterministic | Requires synchronization to avoid race conditions |
