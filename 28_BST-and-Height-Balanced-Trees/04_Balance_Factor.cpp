@@ -4,8 +4,26 @@
 #include <algorithm>
 using namespace std;
 
-// Initial program skeleton for Balance Factor
+struct Node {
+    int key;
+    Node *left = nullptr, *right = nullptr;
+    Node(int k) : key(k) {}
+};
+
+int height(Node* n) { return n ? 1 + max(height(n->left), height(n->right)) : 0; }
+int balanceFactor(Node* n) { return n ? height(n->left) - height(n->right) : 0; }
+
+void printBF(Node* n) {
+    if (!n) return;
+    printBF(n->left);
+    cout << "Node " << n->key << " -> BF = " << balanceFactor(n) << endl;
+    printBF(n->right);
+}
+
 int main() {
-    cout << "Initializing Balance Factor..." << endl;
+    Node* root = new Node(30);
+    root->left = new Node(20);
+    root->left->left = new Node(10);
+    printBF(root);
     return 0;
 }
