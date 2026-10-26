@@ -34,10 +34,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `22_Hamiltonian-Cycle/` | Hamiltonian Cycle | Completed |
 | `23_Graph-Colouring/` | Graph Colouring | Completed |
 | `24_Branch-and-Bound/` | Branch and Bound | Completed |
-| `25_Travelling-Salesman-Problem/` | Travelling Salesman Problem | Planned |
-| `26_Lower-Bound-Theory/` | Lower Bound Theory | Planned |
-| `27_Parallel-Algorithms/` | Parallel Algorithms | Planned |
-| `28_BST-and-Height-Balanced-Trees/` | BST and Height Balanced Trees | Planned |
+| `25_Travelling-Salesman-Problem/` | Travelling Salesman Problem | Completed |
+| `26_Lower-Bound-Theory/` | Lower Bound Theory | Completed |
+| `27_Parallel-Algorithms/` | Parallel Algorithms | Completed |
+| `28_BST-and-Height-Balanced-Trees/` | BST and Height Balanced Trees | Completed |
 | `29_2-3-Trees/` | 2 3 Trees | Planned |
 | `30_B-Trees/` | B Trees | Planned |
 | `31_Tree-and-Graph-Traversals/` | Tree and Graph Traversals | Planned |
