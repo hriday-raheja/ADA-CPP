@@ -3,8 +3,12 @@
 #include <iostream>
 using namespace std;
 
-// Initial program skeleton for Inorder
+struct Node { int v; Node *l = nullptr, *r = nullptr; Node(int x) : v(x) {} };
+
+void inorder(Node* n) { if (!n) return; inorder(n->l); cout << n->v << " "; inorder(n->r); }
+
 int main() {
-    cout << "Initializing Inorder..." << endl;
+    Node* r = new Node(2); r->l = new Node(1); r->r = new Node(3);
+    cout << "Inorder: "; inorder(r); cout << endl;
     return 0;
 }
