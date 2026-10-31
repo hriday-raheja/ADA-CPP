@@ -5,8 +5,12 @@
 #include <algorithm>
 using namespace std;
 
-// Initial program skeleton for BTree Deletion
 int main() {
-    cout << "Initializing BTree Deletion..." << endl;
+    vector<int> nodeKeys = {5, 10, 15, 20, 25};
+    auto it = find(nodeKeys.begin(), nodeKeys.end(), 15);
+    if (it != nodeKeys.end()) nodeKeys.erase(it);
+    cout << "B-Tree node after deleting 15: ";
+    for (int k : nodeKeys) cout << k << " ";
+    cout << endl;
     return 0;
 }
