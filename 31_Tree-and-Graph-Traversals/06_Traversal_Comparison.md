@@ -1,8 +1,9 @@
 # Tree & Graph Traversal Comparison
 
-> Initial study notes outline for **Traversal Comparison**.
-
-## Overview
-
-- Topic: Traversal Comparison
-- Status: Initial draft
+| Traversal | Data Structure | Order | Time | Space |
+|-----------|----------------|-------|------|-------|
+| **Inorder** | Recursion / Stack | Left → Root → Right | `O(n)` | `O(h)` |
+| **Preorder** | Recursion / Stack | Root → Left → Right | `O(n)` | `O(h)` |
+| **Postorder** | Recursion / Stack | Left → Right → Root | `O(n)` | `O(h)` |
+| **DFS** | Stack / Recursion | Deepest branch first | `O(V + E)` | `O(V)` |
+| **BFS** | Queue | Level-by-level (shortest hops) | `O(V + E)` | `O(V)` |
