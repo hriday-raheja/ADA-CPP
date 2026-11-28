@@ -38,10 +38,10 @@ This repository is designed to master asymptotic analysis, Divide & Conquer, Gre
 | `26_Lower-Bound-Theory/` | Lower Bound Theory | Completed |
 | `27_Parallel-Algorithms/` | Parallel Algorithms | Completed |
 | `28_BST-and-Height-Balanced-Trees/` | BST and Height Balanced Trees | Completed |
-| `29_2-3-Trees/` | 2 3 Trees | Planned |
-| `30_B-Trees/` | B Trees | Planned |
-| `31_Tree-and-Graph-Traversals/` | Tree and Graph Traversals | Planned |
-| `32_NP-Completeness/` | NP Completeness | Planned |
+| `29_2-3-Trees/` | 2 3 Trees | Completed |
+| `30_B-Trees/` | B Trees | Completed |
+| `31_Tree-and-Graph-Traversals/` | Tree and Graph Traversals | Completed |
+| `32_NP-Completeness/` | NP Completeness | Completed |
 
 ## Author
 
